@@ -1,0 +1,22 @@
+# Build artifacts
+*.o
+*.d
+mysudo
+
+# macOS
+.DS_Store
+._*
+
+# Editor / IDE
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.xcworkspace/
+*.xcuserdata/
+xcuserdata/
+
+# Debug
+*.dSYM/
+core
